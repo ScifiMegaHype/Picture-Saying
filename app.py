@@ -58,6 +58,20 @@ PUZZLES = { # Server date is used
     "2026-12-14": {"image": "2026-12-14.png", "answer": "President Mandela"},
     "2026-12-15": {"image": "2026-12-15.png", "answer": "The oracle of omaha", "input-hints": ["I once had a friend name Charlie", "I was rich"]},
     "2026-12-16": {"image": "2026-12-16.png", "answer": "Marshall Mathers"},
+    "2026-12-17": {"image": "2026-12-17.png", "answer": "Running on empty"},
+    "2026-12-18": {"image": "2026-12-18.png", "answer": "Lion King"},
+    "2026-12-19": {"image": "2026-12-19.png", "answer": "Finding Nemo"},
+    "2026-12-20": {"image": "2026-12-20.png", "answer": "The big apple"},
+    "2026-12-21": {"image": "2026-12-21.png", "answer": "Beyonce"},
+    "2026-12-22": {"image": "2026-12-22.png", "answer": "Ed Sheeran", "input-hints": ["I am a singer", "I have ginger hair"]},
+    "2026-12-23": {"image": "2026-12-23.png", "answer": "Crying over spilled milk"},
+    "2026-12-24": {"image": "2026-12-24.png", "answer": "Once in a blue moon"},
+    "2026-12-25": {"image": "2026-12-25.png", "answer": "Letting the cat out of the bag"},
+    "2026-12-26": {"image": "2026-12-26.png", "answer": "Head over heels", "input-hints": ["What are those red things?", "Where is the face?"]},
+    "2026-12-27": {"image": "2026-12-27.png", "answer": "Under the weather"},
+    "2026-12-28": {"image": "2026-12-28.png", "answer": "Hitting the sack"},
+    "2026-12-29": {"image": "2026-12-29.png", "answer": "Hitting the nail on the head"},
+    "2026-12-30": {"image": "2026-12-30.png", "answer": "Cost an arm and a leg"},
 }
 FALLBACK_DATE = "2026-11-15"  # used if today has no puzzle yet
 # -------------------------------------------------------------------------
