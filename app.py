@@ -57,7 +57,7 @@ PUZZLES = { # Server date is used
     "2026-12-13": {"image": "2026-12-13.png", "answer": "The Nile River", "input-hints": ["The player is in ...?", "Last card on a poker table?"]},
     "2026-12-14": {"image": "2026-12-14.png", "answer": "President Mandela"},
     "2026-12-15": {"image": "2026-12-15.png", "answer": "The oracle of omaha", "input-hints": ["I once had a friend name Charlie", "I was rich"]},
-    "2026-12-15": {"image": "2026-12-15.png", "answer": "Marshall Mathers"},
+    "2026-12-16": {"image": "2026-12-16.png", "answer": "Marshall Mathers"},
 }
 FALLBACK_DATE = "2026-11-15"  # used if today has no puzzle yet
 # -------------------------------------------------------------------------
